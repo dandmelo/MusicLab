@@ -1,5 +1,7 @@
 # 🎵 MusicLab
 
+![MusicLab - Interface principal](assets/musiclab-preview.png)
+
 **Explore o Universo Musical**
 
 O MusicLab é uma aplicação desktop desenvolvida em Java que permite explorar tonalidades, escalas musicais e acordes de forma interativa, utilizando uma interface gráfica intuitiva e reprodução sonora.
